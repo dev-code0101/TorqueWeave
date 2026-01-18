@@ -1,6 +1,8 @@
-# AI CRM Mock Backend
+# CRM Backend
 
 This package provides a minimal Express + Mongoose API surface that mirrors the contracts expected by the AI CRM frontend proxy routes located under `frontend/app/api/{auth,users,sales-rep}`.
+There are 2 types of seeding used. One is for setting up users and some initial data.
+Second is seeding with radndom leads to tests system capability under load.
 
 ## Features
 
